@@ -7,16 +7,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Hi,%20I%27m%20jinfordev&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Spring%20Boot&descAlignY=60&descSize=22" />
 </p>
 
-<h3 align="center">📚 좋아하는 사람의 책장을 함께 읽는 서비스를 만들고 있어요</h3>
-
-<br>
 
 <!-- 프로젝트 -->
 <h3 align="center">🚀 Project</h3>
 <div align="center">
   <a href="https://github.com/dukjil"><b>덕질책방</b></a><br>
-  연예인이 추천한 책을 모아 보고, 읽은 책을 기록하는 독서 기록 서비스<br><br>
-  <sub>Spring Boot API · React 웹 · React Native(Expo) 앱</sub>
 </div>
 
 <br>
